@@ -1,0 +1,27 @@
+{
+  "slug": "stripe-usage-metered-tiered-billing-auditor",
+  "name": "Stripe Usage-Metered Tiered-Billing Auditor",
+  "platform": "stripe",
+  "niche": "Stripe App Marketplace • SaaS Revenue Operations",
+  "pitch_summary": "Automates the reconciliation of high-volume usage-based billing by cross-referencing raw event logs against Stripe Metered Billing API to detect under-billing gaps and rounding discrepancies in tiered pricing models.",
+  "price_display": "$149/mo",
+  "actions": [
+    "reconcile_meter_events",
+    "detect_billing_leakage",
+    "sync_usage_threshold_alerts"
+  ],
+  "sample_payload": {
+    "meter_id": "mtr_123456789",
+    "billing_cycle_start": 1714521600,
+    "billing_cycle_end": 1717200000,
+    "tolerance_threshold_pct": 0.005,
+    "currency": "usd",
+    "include_pending_invoices": true
+  },
+  "scopes": [
+    "read_write",
+    "billing_read",
+    "meter_events_read"
+  ],
+  "payment_url": "https://buy.stripe.com/00w5kFgMF4pY1lO0VJ9N13K"
+}
